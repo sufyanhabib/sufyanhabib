@@ -1,5 +1,5 @@
 [![image](https://user-images.githubusercontent.com/26720225/229844268-4f112acf-8cc5-41a1-a81c-040a0bf3300c.png)](https://pbs.twimg.com/profile_banners/739818907/1660448770/1500x500)
-
+ 
  
 
 # 👨‍💼 Abubakar Habib
@@ -10,11 +10,11 @@
 **💼 Open to**: Full-time **Frontend Developer** | **Network Engineer** roles                                                        <img align="right" alt="custom octocat" width="150" src="https://i.postimg.cc/76CYhGpM/octocat-1703313914463.png"/><br /> 
 🛠️ **"Delivering reliable IT infrastructure today** 🔗🖥️ **,<br /> building innovative web experiences tomorrow."** 🌐🚀✨
 <br>
-⚡  Happiness comes when your work and words are of benefit to yourself and others.<br>
+<!--⚡  Happiness comes when your work and words are of benefit to yourself and others. -->
 
 </div>
 
-
+<br> <br/>
 ## 🌐 Connect with me:
 [![website](./img/linkedin-light.svg)](https://www.linkedin.com/in/abubakar-habib-58010b142#gh-light-mode-only)
 [![website](./img/linkedin-dark.svg)](https://www.linkedin.com/in/abubakar-habib-58010b142#gh-dark-mode-only)
